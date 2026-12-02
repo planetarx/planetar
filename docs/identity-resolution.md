@@ -109,7 +109,8 @@ In order:
    vessel's position alone. This removes faults 2, 3 and 4 at once.
 2. **Make "dark" a state the system sets.** A vessel becomes `dark-suspected` when its reports
    stop for longer than is normal for it. Only such vessels are candidates. This removes
-   fault 1 and gives the confirm action something to act on.
+   fault 1 and gives the confirm action something to act on. What "normal" is was measured:
+   see [how long vessels are normally silent](#how-long-vessels-are-normally-silent).
 3. **Bound the gap and the search.** Stop projecting after a set time, and widen the radius
    with the gap, since uncertainty grows.
 4. **Send middling scores to review.** The vocabulary already has the word.
@@ -119,9 +120,52 @@ In order:
    offline matcher. The same hidden-vessel data can score this rule, and that number is the
    baseline the learned model has to beat.
 
-The first two are written and tested on the branch `fix/reacquisition-proposals` of
-`planetar-ontology` (2026-12-01, 50 tests passing). The branch is not merged or deployed, so
+A first version of the first two is written and tested on the branch
+`fix/reacquisition-proposals` of `planetar-ontology` (2026-12-01, 50 tests passing): a match
+records a proposed link and does not move the vessel, and only a vessel silent for 30 minutes
+is a candidate. It does not yet set `dark-suspected`. The branch is not merged or deployed, so
 the description above is still what runs.
+
+## How long vessels are normally silent
+
+Measured on 2026-12-01 from the AIS recordings: 496,487 positions from 1,594 vessels over 32.3
+days (2026-10-30 to 2026-12-02 UTC), round Victoria and the waters to its east. A gap is the
+time between one vessel's consecutive reports. Gaps over six hours are counted as the vessel
+leaving and are left out.
+
+| Group | Median gap | 95% of gaps are under | Over 10 min | Over 30 min | Over 60 min |
+|---|---|---|---|---|---|
+| All vessels | 5.0 min | 48 min | 28.8% | 9.6% | 3.6% |
+| Class A transponders | 3.5 min | 28 min | 18.5% | 4.6% | 1.6% |
+| Class B transponders | 12.0 min | 89 min | 57.2% | 23.4% | 9.1% |
+| Under way, over 0.5 knots | 3.0 min | 16 min | 10.9% | 2.1% | 1.1% |
+| Stationary | 7.3 min | 63 min | 41.0% | 14.7% | 5.3% |
+
+What a threshold would let through:
+
+| Silent for | Such silences per day | Heard again within the next hour | Vessels silent this long at a random moment |
+|---|---|---|---|
+| 10 min | 4,503 | 88% | 124 of 189 |
+| 30 min | 1,592 | 74% | 82 of 189 |
+| 60 min | 684 | 55% | 57 of 189 |
+
+The last column is the median over 399 random moments, out of the vessels heard in the previous
+six hours. It overstates somewhat, because it includes vessels that had sailed out of the
+recorded area.
+
+What this shows:
+
+- **Silence is the normal state on this feed.** The feed as a whole did not stop: across the
+  month there was one pause longer than five minutes, of about six minutes, and the median time
+  between any two reports was 3.6 seconds. The silences are per vessel, which points to patchy
+  receiver coverage and not to transponders being switched off.
+- **No single threshold separates "dark" from "not heard".** At 30 minutes, three in four
+  silent vessels are heard again within the hour.
+- **Thirty minutes is a floor for vessels under way,** beyond 98% of their normal gaps. It fits
+  Class B and moored vessels poorly at any value.
+- **The better test is per vessel:** compare the present silence with that vessel's own usual
+  gap, or with how well receivers cover the place it was last heard. With the present feed, a
+  silent vessel is weak evidence on its own, and the evaluation has to account for that.
 
 ## How this relates to the bid
 
