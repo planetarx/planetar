@@ -19,6 +19,7 @@ Non-Markdown odds and ends: the two `CP6-*_ProposalSummary.pdf` filed-summary ar
 Consequences for any work now:
 - **`README.md` is stale** — it is the *pre-submission* dashboard (dated 2026-05-28, "W5", "the bus is the product"). Treat it as historical. `docs/submission-record.md` + the auto-memory supersede it.
 - The submitted content lives frozen in `submission/` fields 01–28. Don't silently "improve" submitted text as if it were still a draft — the artifact is filed.
+- Several other docs also predate the 2026-05-30 re-center and still carry the bus-first framing or pre-submission dates — e.g. `docs/external-reader-briefing.md`, `docs/requirements.md`, `HANDOFF-DEMO.md` (2026-05-19 demo bring-up). Historical; don't copy their framing. `planetarx-platform-HANDOFF.md` is only a pointer to `../planetar-platform/91-HANDOFF.md`.
 - The one live obligation: **planetar.ca must stay up and evaluator-drivable** (cited in the synopsis, overview, MC-1, PRC-4). Evaluation runs ~3–6 months.
 
 ## The three-layer document pipeline (the thing to understand)
@@ -43,10 +44,11 @@ There is nothing to compile; the equivalent discipline is staying under DIP's ha
 
 - Count characters (not words) between the markers:
   ```sh
-  awk '/--- PASTE THIS BELOW ---/{f=1;next}/--- END PASTE ---/{f=0}f' submission/13-prc1-st-merit.md | head -c -1 | wc -m
+  awk '/--- PASTE THIS BELOW ---/{f=1;next}/--- END PASTE ---/{f=0}f' submission/13-prc1-st-merit.md \
+    | python3 -c 'import sys; print(len(sys.stdin.buffer.read().decode("utf-8").rstrip("\n")))'
   ```
-  Loop over `submission/*.md` to check all fields. Where a file has a `**LOCAL CHAR COUNT:**` header line, it must match DIP's counter within ±2 (not every file carries one — e.g. `03-project-synopsis.md` doesn't).
-- The Project Synopsis is the field to watch (2,000 cap; the filed paste block measures ~1,870 with the command above). Don't add blank lines back.
+  Don't swap in `head -c -1 | wc -m`: BSD `head` on macOS rejects `-c -1` and the pipeline prints `0`, and `wc -m` counts bytes when the locale isn't a valid UTF-8 one (every em-dash then counts 3). Loop over `submission/*.md` to check all fields. Where a file has a `**LOCAL CHAR COUNT:**` header line, it must match DIP's counter within ±2 (not every file carries one — e.g. `03-project-synopsis.md` doesn't). Two filed headers disagree with their paste blocks as measured 2026-12-01 — `12-mc2-alignment.md` says 2793 (block is 2,782) and `17-prc5-gba-plus.md` says 2894 (block is 2,912); both are under cap, so re-count rather than trust a header.
+- The Project Synopsis is the field to watch (2,000 cap; the filed paste block measures 1,858 characters, 1,870 bytes). Don't add blank lines back.
 - Smart-quote / em-dash auto-conversion in DIP can push a file over cap — replace `" " ' ' — –` with ASCII `" ' -` if DIP disagrees with the local count.
 - Markdown→plaintext stripping (bold/italic/headings/workspace meta) before pasting is documented step-by-step in `docs/pre-submission-checklist.md` (T-3).
 
@@ -59,6 +61,6 @@ There is nothing to compile; the equivalent discipline is staying under DIP's ha
 
 ## Gotchas
 
-- `.claude/worktrees/repoint-pt2/` is a stale git worktree, **not** the live tree — never edit files there.
+- `.claude/worktrees/repoint-pt2/` is a stale, git-tracked copy of the thinking docs (it is not a registered worktree — `git worktree list` shows only the main tree), **not** the live tree — never edit files there, and expect duplicate hits from repo-wide `grep`.
 - On the author's local machine, `submission/.#25-glossary.md` may appear as an Emacs lock symlink (dangling) — ignore; don't commit or "fix" it.
-- Repos the bid cites are frozen at tag `submission-2026-05-30` (commit hashes in `docs/submission-record.md`). If you re-verify a claim against external code, check out that tag, not `HEAD`.
+- Repos the bid cites are frozen at tag `submission-2026-05-30` (commit hashes in `docs/submission-record.md`). If you re-verify a claim against external code, use that tag, not `HEAD` — and the tags are **not** in the `planetarx/` sibling clones (re-rooted with squashed history on 2026-06-10); they are on the `github.com/sness23/<repo>` copies, so fetch from there.
