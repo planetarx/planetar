@@ -36,8 +36,9 @@ a proprietary application on the bus. The Apache licence on the wire format is t
 page explains what a third party may and may not do.
 
 **Third-party notices.** Data sources carry obligations: a credit for aircraft data, the terms
-of the AIS provider, the terms of the webcams, the licence of the radar benchmark. These are
-handled in each repository's notes, not collected anywhere.
+of the AIS provider, the terms of the webcams, the licence of the radar benchmark. They are
+now collected on the [data sources](../data-sources.md) page, which shows that several have no
+recorded terms at all.
 
 **Signs of life.** Commits are by one person. There is no roadmap in the form outsiders expect,
 no release notes, no blog, no talk, no paper.

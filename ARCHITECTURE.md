@@ -161,7 +161,8 @@ These facts are shared by every service, in every language.
 | Simulated data | Published under `sim.`, for example `sim.vessel.ais.position`, never on the real topic |
 
 A consumer that subscribes to a topic nobody publishes gets no error, only silence. When wiring a
-new consumer, check the topic against what the publisher actually sends.
+new consumer, check the topic against what the publisher actually sends. [Bus topics](docs/topics.md)
+lists every topic with its publishers and consumers.
 
 ## The wider platform
 

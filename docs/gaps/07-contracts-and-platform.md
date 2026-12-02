@@ -23,7 +23,9 @@ platform's broker adapter, and the publishers in each Python service. A change t
 must be made in each. Nothing checks that they agree.
 
 **Checked topics.** A topic is a string. A consumer that subscribes to a topic nobody publishes
-gets no error. Nothing lists which service publishes which topic with which payload.
+gets no error. A first [hand-built list of topics](../topics.md) now exists and already shows
+nine mismatches, including published streams with no consumer and a stream the entity graph
+expects that nobody sends. Nothing checks it automatically.
 
 **Checked payloads.** Payloads are JSON whose shape is agreed in a README. The registry that
 could generate and validate them is a prototype that the running services do not use.
