@@ -8,6 +8,7 @@ Start with the [project README](../README.md) if you have not read it. These pag
 | [Architecture](../ARCHITECTURE.md) | How the system fits together: the five layers, the wire contract, where the learned model sits, and how it is deployed |
 | [Philosophy](philosophy.md) | The principles the project is built on, and what each one means in practice |
 | [Applications](apps.md) | What you can see and use today: the analyst workspace, the whale tracker, and the pattern for building another |
+| [How identity is resolved today](identity-resolution.md) | What the entity graph does to decide two observations are the same thing, and the faults in it |
 | [What the bus guarantees](bus-guarantees.md) | Ordering, the log, delivery on each transport, and what a client cannot rely on |
 | [Bus topics](topics.md) | Every topic, who publishes it and who consumes it, and the mismatches that shows |
 | [Data sources](data-sources.md) | Every external source and the terms it comes with |

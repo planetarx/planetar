@@ -14,6 +14,7 @@ This is the least built part of Planetar, and the part an evaluator will ask abo
 | Stage 2: matching radar to AIS | A proximity baseline: place each AIS vessel at the radar instant, assign one-to-one within a distance. No learning | 2026-11-11 |
 | First real pass | 4 matched, 22 unmatched candidates, low scores, none confirmed as vessels | 2026-11-11 |
 | Paired data | AIS has been recorded since 2026-10-30; radar passes are fetched | 2026-11-23 |
+| Matching in the live entity graph | A separate hand-written rule: project each vessel along its last course and attach a detection within 1.5 nautical miles. It has faults, set out in [how identity is resolved today](../identity-resolution.md) | 2026-12-01 |
 
 ## What is missing
 
