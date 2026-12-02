@@ -33,10 +33,10 @@ npm run lint
 
 - React 19, Vite and TypeScript.
 - The WebSocket and graph addresses are fixed at build time through `VITE_WS_URL` and `VITE_ONTOLOGY_URL`.
-- The repository's README is still the build tool's template. The real documentation is in `docs/`.
 
 ## Read next
 
+- [README](https://github.com/planetarx/planetar-ui/blob/main/README.md)
 - [Flow and trace design](https://github.com/planetarx/planetar-ui/blob/main/docs/FLOW-TRACE.md)
 
 [All repositories](README.md) · [Architecture](../architecture.md)
