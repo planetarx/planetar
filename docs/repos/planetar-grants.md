@@ -31,4 +31,4 @@ As recorded on 2026-11-06; the repository's own README is the authority.
 - [Dashboard](https://github.com/planetarx/planetar-grants/blob/main/README.md)
 - [Decisions](https://github.com/planetarx/planetar-grants/blob/main/planetar-brainstorm/DECISIONS.md)
 
-[All repositories](README.md) · [Architecture](../architecture.md)
+[All repositories](README.md) · [Architecture](../../ARCHITECTURE.md)

@@ -39,4 +39,4 @@ npm run lint
 - [README](https://github.com/planetarx/planetar-ui/blob/main/README.md)
 - [Flow and trace design](https://github.com/planetarx/planetar-ui/blob/main/docs/FLOW-TRACE.md)
 
-[All repositories](README.md) · [Architecture](../architecture.md)
+[All repositories](README.md) · [Architecture](../../ARCHITECTURE.md)

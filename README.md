@@ -27,7 +27,8 @@ The submitted text under `ch13/submission/` is filed. Do not edit it as if it we
 
 | If you want | Read |
 |---|---|
-| How the system fits together | [Architecture](docs/architecture.md) |
+| To try it yourself | [Getting started](GETTING-STARTED.md) |
+| How the system fits together | [Architecture](ARCHITECTURE.md) |
 | Why it is built this way | [Philosophy](docs/philosophy.md) |
 | What you can use today | [Applications](docs/apps.md), or go straight to [vic.planetar.ca](https://vic.planetar.ca) |
 | What each repository does | [Repositories](docs/repos/README.md), one page each |

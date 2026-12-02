@@ -13,8 +13,10 @@ Until 2026-12-01 this repo was only the IDEaS Challenge 13 proposal workspace. A
 ## Layout
 
 - `README.md` — the front door: what Planetar is, status, live sites, the code repos by layer.
+- `GETTING-STARTED.md` — three ways in (live sites, the workspace alone, the full stack on Linux). Its commands and ports are copied from the sibling repos' READMEs; re-check them there when those change. The full-stack steps were not run end to end when written (2026-12-01).
+- `ARCHITECTURE.md` — the five layers, a walk through one message, the wire contract, the platform, deployment. `docs/architecture.md` is a stub kept so older links still land.
 - `ROADMAP.md` — future plans across the whole Planetar line of work.
-- `docs/` — newcomer documentation: `architecture.md`, `philosophy.md`, `apps.md`, and `repos/` with one page per sibling repo plus an index. Each repo page is a dated summary of that repo's README; when a repo changes, update its page and the "State recorded" date. Private, local-only and non-repo directories have pages too (since 2026-12-01), listed under "Not public" in `docs/repos/README.md` with an "Availability" row in place of a URL; those pages say what the work is and its state, and never carry names of people, contacts, budgets, customer or partner targets, or competitor analysis. The pages avoid internal host names and unmeasured numbers.
+- `docs/` — newcomer documentation: `philosophy.md`, `apps.md`, and `repos/` with one page per sibling repo plus an index. Each repo page is a dated summary of that repo's README; when a repo changes, update its page and the "State recorded" date. Private, local-only and non-repo directories have pages too (since 2026-12-01), listed under "Not public" in `docs/repos/README.md` with an "Availability" row in place of a URL; those pages say what the work is and its state, and never carry names of people, contacts, budgets, customer or partner targets, or competitor analysis. The pages avoid internal host names and unmeasured numbers.
 - `ch13/` — the filed IDEaS CFP6 Challenge 13 bid (CP6-132484), under evaluation. **Read `ch13/CLAUDE.md` before touching anything there**: it has the three-layer document pipeline, the character-count protocol and the post-submission rules. Text under `ch13/submission/` is filed; don't "improve" it.
 
 ## Rules for the root docs

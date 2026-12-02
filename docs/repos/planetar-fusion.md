@@ -40,4 +40,4 @@ git submodule update --init      # the xView3 scorer
 - [Design](https://github.com/planetarx/planetar-fusion/blob/main/docs/DESIGN.md)
 - [README and results](https://github.com/planetarx/planetar-fusion/blob/main/README.md)
 
-[All repositories](README.md) · [Architecture](../architecture.md)
+[All repositories](README.md) · [Architecture](../../ARCHITECTURE.md)

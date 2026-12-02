@@ -31,4 +31,4 @@ As recorded on 2026-11-23; the repository's own README is the authority.
 
 - [Version 2 specification](https://github.com/planetarx/planetar-disruptor/blob/main/SPEC-hlc-envelope.md)
 
-[All repositories](README.md) · [Architecture](../architecture.md)
+[All repositories](README.md) · [Architecture](../../ARCHITECTURE.md)

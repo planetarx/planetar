@@ -34,4 +34,4 @@ npm test        # no network needed
 
 - [README](https://github.com/planetarx/planetar-adsb/blob/main/README.md)
 
-[All repositories](README.md) · [Architecture](../architecture.md)
+[All repositories](README.md) · [Architecture](../../ARCHITECTURE.md)

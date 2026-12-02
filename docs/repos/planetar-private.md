@@ -24,4 +24,4 @@ As recorded on 2026-11-14.
 
 - Nothing is copied from here into a public repository without the names removed.
 
-[All repositories](README.md) · [Architecture](../architecture.md) · [Roadmap](../../ROADMAP.md)
+[All repositories](README.md) · [Architecture](../../ARCHITECTURE.md) · [Roadmap](../../ROADMAP.md)

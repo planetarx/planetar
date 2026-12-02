@@ -38,4 +38,4 @@ npm run publish-synth
 
 - [README](https://github.com/planetarx/planetar-ontology/blob/main/README.md)
 
-[All repositories](README.md) · [Architecture](../architecture.md)
+[All repositories](README.md) · [Architecture](../../ARCHITECTURE.md)

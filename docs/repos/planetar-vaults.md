@@ -36,4 +36,4 @@ python3 tools/index.py --report data-quality.md
 - [Design](https://github.com/planetarx/planetar-vaults/blob/main/docs/DESIGN.md)
 - [Record format](https://github.com/planetarx/planetar-vaults/blob/main/docs/CONVENTIONS.md)
 
-[All repositories](README.md) · [Architecture](../architecture.md)
+[All repositories](README.md) · [Architecture](../../ARCHITECTURE.md)

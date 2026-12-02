@@ -25,4 +25,4 @@ As recorded on 2026-10-22.
 - GPLv3.
 - The repository keeps a dated research log, as evidence for funding programmes that require one.
 
-[All repositories](README.md) · [Architecture](../architecture.md) · [Roadmap](../../ROADMAP.md)
+[All repositories](README.md) · [Architecture](../../ARCHITECTURE.md) · [Roadmap](../../ROADMAP.md)

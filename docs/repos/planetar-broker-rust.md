@@ -29,4 +29,4 @@ cargo test
 
 - The C broker in `planetar-broker` is the reference. Its protocol test clients can be pointed at another implementation as a conformance check.
 
-[All repositories](README.md) · [Architecture](../architecture.md) · [Roadmap](../../ROADMAP.md)
+[All repositories](README.md) · [Architecture](../../ARCHITECTURE.md) · [Roadmap](../../ROADMAP.md)

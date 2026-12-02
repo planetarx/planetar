@@ -35,4 +35,4 @@ node demo-fusion.mjs   # two types and identity resolution
 
 - [README](https://github.com/planetarx/planetar-registry/blob/main/README.md)
 
-[All repositories](README.md) · [Architecture](../architecture.md)
+[All repositories](README.md) · [Architecture](../../ARCHITECTURE.md)

@@ -27,4 +27,4 @@ As recorded on 2026-11-14.
 - Canada's Radiocommunication Act, section 9(2), bars intercepting and then divulging or using radio traffic without the consent of the sender or intended recipient. Private listening and public rebroadcast are therefore very different things. This is not legal advice.
 - Whale-watch operators appear to share sightings on an encrypted UHF channel, not on VHF, so the source may not carry what the whale tracker wants.
 
-[All repositories](README.md) · [Architecture](../architecture.md) · [Roadmap](../../ROADMAP.md)
+[All repositories](README.md) · [Architecture](../../ARCHITECTURE.md) · [Roadmap](../../ROADMAP.md)

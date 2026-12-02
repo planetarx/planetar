@@ -39,4 +39,4 @@ npm test                # Playwright
 - [Design](https://github.com/planetarx/planetar-ui-orca/blob/main/docs/superpowers/specs/2026-10-31-planetar-ui-orca-design.md)
 - [Wire contract](https://github.com/planetarx/planetar-ui-orca/blob/main/docs/CONTRACT.md)
 
-[All repositories](README.md) · [Architecture](../architecture.md)
+[All repositories](README.md) · [Architecture](../../ARCHITECTURE.md)

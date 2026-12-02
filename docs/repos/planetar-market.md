@@ -36,4 +36,4 @@ npm start        # catalogue API on port 4100
 - [Thesis](https://github.com/planetarx/planetar-market/blob/main/THESIS.md)
 - [Design](https://github.com/planetarx/planetar-market/blob/main/DESIGN.md)
 
-[All repositories](README.md) · [Architecture](../architecture.md)
+[All repositories](README.md) · [Architecture](../../ARCHITECTURE.md)

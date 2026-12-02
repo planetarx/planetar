@@ -28,4 +28,4 @@ cd palantir/sandbox && npm install && npm test
 
 - The clones of upstream repositories it refers to are large and are not kept under version control.
 
-[All repositories](README.md) · [Architecture](../architecture.md) · [Roadmap](../../ROADMAP.md)
+[All repositories](README.md) · [Architecture](../../ARCHITECTURE.md) · [Roadmap](../../ROADMAP.md)

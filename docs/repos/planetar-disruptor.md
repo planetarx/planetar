@@ -36,4 +36,4 @@ make -C phase0 test-integ   # needs a built planetar-broker
 - [Roadmap](https://github.com/planetarx/planetar-disruptor/blob/main/ROADMAP.md)
 - [Results](https://github.com/planetarx/planetar-disruptor/blob/main/phase0/RESULTS.md)
 
-[All repositories](README.md) · [Architecture](../architecture.md)
+[All repositories](README.md) · [Architecture](../../ARCHITECTURE.md)

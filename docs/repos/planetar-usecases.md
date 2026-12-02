@@ -19,4 +19,4 @@ As recorded on 2026-11-23.
 - Research only. Nothing has been built, no candidate has been tested, and no buyer has been interviewed.
 - The scores are unvalidated judgement, and many entries rest on search summaries that need checking before they are quoted.
 
-[All repositories](README.md) · [Architecture](../architecture.md) · [Roadmap](../../ROADMAP.md)
+[All repositories](README.md) · [Architecture](../../ARCHITECTURE.md) · [Roadmap](../../ROADMAP.md)

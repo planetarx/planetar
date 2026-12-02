@@ -39,4 +39,4 @@ uv venv --python 3.11 .venv && uv pip install --python .venv/bin/python -e ".[de
 - A "not met" on a disclosure control means a register entry is blank. It does not mean a department broke a rule.
 - Publication waits on the founder's approval.
 
-[All repositories](README.md) · [Architecture](../architecture.md) · [Roadmap](../../ROADMAP.md)
+[All repositories](README.md) · [Architecture](../../ARCHITECTURE.md) · [Roadmap](../../ROADMAP.md)

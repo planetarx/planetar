@@ -38,4 +38,4 @@ make run-sai
 
 - [README](https://github.com/planetarx/planetar-acoustic/blob/main/README.md)
 
-[All repositories](README.md) · [Architecture](../architecture.md)
+[All repositories](README.md) · [Architecture](../../ARCHITECTURE.md)

@@ -25,4 +25,4 @@ As recorded on 2026-11-06.
 - Private because the working notes name individuals and carry local file paths. It would need scrubbing before publication.
 - It supersedes the earlier notes in `planetar-research` where they disagree.
 
-[All repositories](README.md) · [Architecture](../architecture.md) · [Roadmap](../../ROADMAP.md)
+[All repositories](README.md) · [Architecture](../../ARCHITECTURE.md) · [Roadmap](../../ROADMAP.md)

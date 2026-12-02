@@ -34,4 +34,4 @@ flutter test
 - Flutter and Dart.
 - The broker runs only on Linux. For development on macOS the repository includes a small stand-in that speaks the same TCP contract, without the log or shared memory.
 
-[All repositories](README.md) · [Architecture](../architecture.md) · [Roadmap](../../ROADMAP.md)
+[All repositories](README.md) · [Architecture](../../ARCHITECTURE.md) · [Roadmap](../../ROADMAP.md)

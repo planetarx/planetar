@@ -18,4 +18,4 @@ As recorded on 2026-11-08.
 
 - In development. It lives on a separate Windows machine and is not part of the main workspace.
 
-[All repositories](README.md) · [Architecture](../architecture.md) · [Roadmap](../../ROADMAP.md)
+[All repositories](README.md) · [Architecture](../../ARCHITECTURE.md) · [Roadmap](../../ROADMAP.md)

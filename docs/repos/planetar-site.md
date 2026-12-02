@@ -32,4 +32,4 @@ python3 -m http.server 7090 --bind 127.0.0.1
 
 - [Server configuration](https://github.com/planetarx/planetar-site/blob/main/deploy/planetar.nginx)
 
-[All repositories](README.md) · [Architecture](../architecture.md)
+[All repositories](README.md) · [Architecture](../../ARCHITECTURE.md)

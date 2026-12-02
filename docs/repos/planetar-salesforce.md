@@ -25,4 +25,4 @@ As recorded on 2026-11-06.
 - Copyrighted papers are kept out of the repository.
 - Pages that refuse automated access are not worked around.
 
-[All repositories](README.md) · [Architecture](../architecture.md) · [Roadmap](../../ROADMAP.md)
+[All repositories](README.md) · [Architecture](../../ARCHITECTURE.md) · [Roadmap](../../ROADMAP.md)

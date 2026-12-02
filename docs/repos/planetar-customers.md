@@ -22,4 +22,4 @@ As recorded on 2026-11-14.
 
 - Names of people are kept in `planetar-private`, not here.
 
-[All repositories](README.md) · [Architecture](../architecture.md) · [Roadmap](../../ROADMAP.md)
+[All repositories](README.md) · [Architecture](../../ARCHITECTURE.md) · [Roadmap](../../ROADMAP.md)

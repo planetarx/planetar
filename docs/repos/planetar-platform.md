@@ -43,4 +43,4 @@ npm run automation
 - [Roadmap](https://github.com/planetarx/planetar-platform/blob/main/90-ROADMAP.md)
 - [Current state](https://github.com/planetarx/planetar-platform/blob/main/91-HANDOFF.md)
 
-[All repositories](README.md) · [Architecture](../architecture.md)
+[All repositories](README.md) · [Architecture](../../ARCHITECTURE.md)

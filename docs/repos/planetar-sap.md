@@ -36,4 +36,4 @@ npm run cli -- reconcile 2026-Q3
 - TypeScript on Node 22.18 or later, no dependencies. GPLv3.
 - Built under clean-room rules: no vendor trial, licence or sandbox; no vendor source code; no copying of vendor table names or documentation wording. Specifications come from public standards, law and textbooks.
 
-[All repositories](README.md) · [Architecture](../architecture.md) · [Roadmap](../../ROADMAP.md)
+[All repositories](README.md) · [Architecture](../../ARCHITECTURE.md) · [Roadmap](../../ROADMAP.md)

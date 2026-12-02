@@ -39,4 +39,4 @@ make test
 
 - [README](https://github.com/planetarx/planetar-sat/blob/main/README.md)
 
-[All repositories](README.md) · [Architecture](../architecture.md)
+[All repositories](README.md) · [Architecture](../../ARCHITECTURE.md)
