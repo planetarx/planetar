@@ -33,9 +33,11 @@ could generate and validate them is a prototype that the running services do not
 **Schema evolution.** One document describes how the AIS payload may change. There is no general
 rule for versioning a payload, and no way for a consumer to say which version it understands.
 
-**Backpressure and delivery guarantees, stated.** What happens to a slow subscriber? What does a
-publisher know about whether its message was logged? The answers are in the broker's source and
-not in a contract a client author can rely on.
+**Backpressure and delivery guarantees, stated.** These are now written down in
+[what the bus guarantees](../bus-guarantees.md), read from the source. Writing them down showed
+three things worth a decision: a TCP subscriber such as the entity graph cannot tell that it
+missed a message; the log is flushed to disk at rotation and shutdown, not per message; and the
+broker and the bridge use different wildcard rules.
 
 **Replay as a feature.** The broker logs everything, and the log is the stated source of truth,
 but a consumer cannot ask the broker for messages from a point in the past.

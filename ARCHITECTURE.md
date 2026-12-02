@@ -162,7 +162,8 @@ These facts are shared by every service, in every language.
 
 A consumer that subscribes to a topic nobody publishes gets no error, only silence. When wiring a
 new consumer, check the topic against what the publisher actually sends. [Bus topics](docs/topics.md)
-lists every topic with its publishers and consumers.
+lists every topic with its publishers and consumers, and
+[what the bus guarantees](docs/bus-guarantees.md) says what a client can rely on.
 
 ## The wider platform
 
