@@ -1,6 +1,6 @@
 # The repositories
 
-Planetar is built as many small repositories, each with one job. This page lists the public ones in the order the data flows through them. Each has its own page here with what it is, its state, and how to run it.
+Planetar is built as many small repositories, each with one job. The public ones are listed first, in the order the data flows through them, and the non-public ones after. Each has its own page here with what it is, its state, and how to run it.
 
 The state on each page is dated. The repository's own README is always the authority.
 
@@ -35,11 +35,24 @@ The state on each page is dated. The repository's own README is always the autho
 
 This repository, `planetar`, is the documentation and the record of the first bid.
 
-## Not listed here
+## Not public
 
-Some work is not public, or not yet published:
+These are private, unpublished, or not repositories at all. Each has a page describing what it is; the code or documents themselves are not available.
 
-- **Started and still local:** the AI-governance build (`planetar-govern`), airspace deconfliction for uncrewed aircraft (`planetar-airspace`), and marine VHF radio as a source (`planetar-vhf`). The [roadmap](../../ROADMAP.md) describes each.
-- **Private clients:** a mobile client and a 3D client of Victoria, both of which read the same bus as the web applications.
-- **Private research:** studies of how the large closed platforms work, an open source ERP in its early stages, and the customer plans.
-- **A Rust port of the broker:** named, not started.
+| Name | Availability | What it is |
+|---|---|---|
+| [`planetar-govern`](planetar-govern.md) | Local only, not yet published | AI governance: government requirements as versioned controls, checked against registered AI systems. |
+| [`planetar-airspace`](planetar-airspace.md) | Local only, not yet published | Airspace deconfliction for uncrewed aircraft, in four dimensions. |
+| [`planetar-vhf`](planetar-vhf.md) | Local only, not yet published | Marine VHF radio as a source: listen, transcribe, publish. |
+| [`planetar-flutter`](planetar-flutter.md) | Private repository | The mobile client: operations, channels and a live vessel map on a phone. |
+| [`planetar-ue`](planetar-ue.md) | Private repository | The 3D client: a walkable Victoria with live aircraft. |
+| [`planetar-broker-rust`](planetar-broker-rust.md) | Private repository | A planned Rust port of the broker. |
+| [`planetar-sap`](planetar-sap.md) | Private repository | An independent open source ERP, built one piece at a time. |
+| [`planetar-salesforce`](planetar-salesforce.md) | Private repository | Research: how Salesforce's core platform works, from public evidence. |
+| [`planetar-palantir`](planetar-palantir.md) | Private repository | Research: how Palantir's platforms work, from public sources. |
+| [`planetar-customers`](planetar-customers.md) | Private repository | The plan for Planetar's first customers. |
+| [`planetar-private`](planetar-private.md) | Private repository | Everything that names people or carries confidential business detail. |
+| [`planetar-usecases`](planetar-usecases.md) | Working directory, not a git repository | Research: what has been built on Palantir, and which non-marine application Planetar should build next. |
+| [`planetar-research`](planetar-research.md) | Working directory, not a git repository | Earlier research notes and a local sandbox for the Palantir Ontology. |
+
+There is also `planetarx`, a placeholder repository with no source in it.

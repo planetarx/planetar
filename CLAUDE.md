@@ -14,7 +14,7 @@ Until 2026-12-01 this repo was only the IDEaS Challenge 13 proposal workspace. A
 
 - `README.md` — the front door: what Planetar is, status, live sites, the code repos by layer.
 - `ROADMAP.md` — future plans across the whole Planetar line of work.
-- `docs/` — newcomer documentation: `architecture.md`, `philosophy.md`, `apps.md`, and `repos/` with one page per **public** sibling repo plus an index. Each repo page is a dated summary of that repo's README; when a repo changes, update its page and the "State recorded" date. Non-public and unpublished repos get no page — they are described without detail under "Not listed here" in `docs/repos/README.md`. The pages avoid internal host names and unmeasured numbers.
+- `docs/` — newcomer documentation: `architecture.md`, `philosophy.md`, `apps.md`, and `repos/` with one page per sibling repo plus an index. Each repo page is a dated summary of that repo's README; when a repo changes, update its page and the "State recorded" date. Private, local-only and non-repo directories have pages too (since 2026-12-01), listed under "Not public" in `docs/repos/README.md` with an "Availability" row in place of a URL; those pages say what the work is and its state, and never carry names of people, contacts, budgets, customer or partner targets, or competitor analysis. The pages avoid internal host names and unmeasured numbers.
 - `ch13/` — the filed IDEaS CFP6 Challenge 13 bid (CP6-132484), under evaluation. **Read `ch13/CLAUDE.md` before touching anything there**: it has the three-layer document pipeline, the character-count protocol and the post-submission rules. Text under `ch13/submission/` is filed; don't "improve" it.
 
 ## Rules for the root docs
@@ -24,7 +24,7 @@ Until 2026-12-01 this repo was only the IDEaS Challenge 13 proposal workspace. A
 - **Every status carries a date**, written absolutely (`2026-12-01`). Re-verify against the source before changing or repeating one.
 - **Claim only what was measured**, and never present a plan as a result. The README and roadmap are read by evaluators of two live bids (planetar.ca links here indirectly); don't add performance or funding claims that the bids' records don't support.
 - **Two bids, two theses.** Challenge 13 is the learned cross-modal fusion model (the bus is enabling infrastructure). Challenge 14 inverts it: the provenance and compliance layer is the hero. Don't blend them in the root docs.
-- **Public repo.** No names of people, budgets, cash position or contact lists; those live in `planetar-private`. Private sibling repos are described without detail.
+- **Public repo.** No names of people, budgets, cash position or contact lists; those live in `planetar-private`. Pages about private sibling repos describe the work, not its confidential contents.
 - Patent wording, when it comes up: "applicant-named inventor on US Patent 10,936,582" — never ownership phrasing.
 
 ## Checks

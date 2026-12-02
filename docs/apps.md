@@ -48,8 +48,8 @@ Code: [`planetar-site`](repos/planetar-site.md).
 
 ## Other clients
 
-A mobile client and a 3D client of Victoria read the same bus through the same bridge protocol as
-the web applications. They are not public.
+A [mobile client](repos/planetar-flutter.md) and a [3D client of Victoria](repos/planetar-ue.md)
+read the same bus as the web applications. They are not public.
 
 ## Services without a screen
 
