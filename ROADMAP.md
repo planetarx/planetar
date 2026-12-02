@@ -160,6 +160,12 @@ a time, runs alongside in private repositories.
 
 Decisions on record: `planetar-grants/planetar-brainstorm/DECISIONS.md`.
 
+## What this roadmap leaves out
+
+A roadmap lists intentions. [What Planetar is missing](docs/gaps/README.md) is a critical review
+of the system as it stands on 2026-12-01: automated testing, monitoring, access control in the
+running services, a first run for newcomers, and the other things that plans tend to omit.
+
 ## Where the detailed plans live
 
 | Subject | Source |

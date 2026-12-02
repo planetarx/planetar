@@ -33,6 +33,7 @@ The submitted text under `ch13/submission/` is filed. Do not edit it as if it we
 | What you can use today | [Applications](docs/apps.md), or go straight to [vic.planetar.ca](https://vic.planetar.ca) |
 | What each repository does | [Repositories](docs/repos/README.md), one page each |
 | Where Planetar is going | [Roadmap](ROADMAP.md) |
+| What is weak or missing | [Critical review](docs/gaps/README.md) |
 | The first funding bid, as filed | [`ch13/`](ch13/README.md) |
 
 ## The code

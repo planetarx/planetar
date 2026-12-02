@@ -10,6 +10,7 @@ Start with the [project README](../README.md) if you have not read it. These pag
 | [Applications](apps.md) | What you can see and use today: the analyst workspace, the whale tracker, and the pattern for building another |
 | [Repositories](repos/README.md) | One page for each public repository: what it is, its state, how to run it |
 | [Roadmap](../ROADMAP.md) | Where the project is going |
+| [What is missing](gaps/README.md) | A critical review of the system and what should be added, in seven areas |
 | [The first bid](../ch13/README.md) | The filed IDEaS Challenge 13 proposal and the evidence behind it |
 
 Every statement of status in these pages carries a date. The code repositories move faster than
