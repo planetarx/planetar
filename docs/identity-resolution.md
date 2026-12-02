@@ -119,7 +119,9 @@ In order:
    offline matcher. The same hidden-vessel data can score this rule, and that number is the
    baseline the learned model has to beat.
 
-The first two are small changes to one file each, with tests.
+The first two are written and tested on the branch `fix/reacquisition-proposals` of
+`planetar-ontology` (2026-12-01, 50 tests passing). The branch is not merged or deployed, so
+the description above is still what runs.
 
 ## How this relates to the bid
 
