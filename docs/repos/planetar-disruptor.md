@@ -30,10 +30,6 @@ make -C phase0 test         # unit tests
 make -C phase0 test-integ   # needs a built planetar-broker
 ```
 
-## Worth knowing
-
-- The README's first status line still says no code exists. The section further down is the current one.
-
 ## Read next
 
 - [Start here](https://github.com/planetarx/planetar-disruptor/blob/main/FIRST-PRINCIPLES.md)
