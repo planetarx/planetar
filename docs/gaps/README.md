@@ -48,6 +48,8 @@ Ordered by what unblocks the most, not by size.
 | 9 | Merged branches and tagged releases | The thesis code is not on `main` in two repositories | [Developer experience](04-developer-experience.md) |
 | 10 | Governance in the running entity graph | It is the stated differentiator and it is not deployed | [Trust and access](02-trust-and-access.md) |
 
+Drafts of how to do the first of these are under [proposals](../proposals/README.md).
+
 ## The areas
 
 | Page | Covers |
