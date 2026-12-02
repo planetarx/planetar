@@ -1,0 +1,15 @@
+# Planetar documentation
+
+Start with the [project README](../README.md) if you have not read it. These pages go deeper.
+
+| Page | What it covers |
+|---|---|
+| [Architecture](architecture.md) | How the system fits together: the five layers, the wire contract, where the learned model sits, and how it is deployed |
+| [Philosophy](philosophy.md) | The principles the project is built on, and what each one means in practice |
+| [Applications](apps.md) | What you can see and use today: the analyst workspace, the whale tracker, and the pattern for building another |
+| [Repositories](repos/README.md) | One page for each public repository: what it is, its state, how to run it |
+| [Roadmap](../ROADMAP.md) | Where the project is going |
+| [The first bid](../ch13/README.md) | The filed IDEaS Challenge 13 proposal and the evidence behind it |
+
+Every statement of status in these pages carries a date. The code repositories move faster than
+this documentation, so each repository's own README is the authority on its current state.
