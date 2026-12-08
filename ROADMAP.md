@@ -47,11 +47,11 @@ Three rules order the work:
 **The AI-governance bid** (Innovative Solutions Canada Call 004, Shared Services Canada, up to
 $2M, one contract expected).
 
-- 2026-12-15: readiness gate. Bid only if every item passes.
-- 2026-12-22, 14:00 ET: the call closes.
-- The latest recorded status is 2026-11-06. At that date the critical path was finding an
-  external reviewer by about 2026-11-25. Nothing later is on record, so whether the bid is still
-  on track is not known from the files.
+- **Not bid (decided 2026-12-08).** No external reviewer had been contacted, and the bid's
+  pass/fail TRL question needs one named with title, so the 2026-12-15 readiness gate could not
+  pass. The call closes 2026-12-22 without us.
+- Next: build for the next call. Find a reviewer without deadline pressure and keep the
+  assessor moving.
 - Plan and gate: `planetar-grants/planetar-isc-ai-governance/PLAN.md`.
 
 **Eurostars Call 12.** Opens 2026-12-17 and closes 2027-03-04. A Canadian company can lead with
