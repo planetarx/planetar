@@ -54,12 +54,13 @@ $2M, one contract expected).
   assessor moving.
 - Plan and gate: `planetar-grants/planetar-isc-ai-governance/PLAN.md`.
 
-**Eurostars Call 12.** Opens 2026-12-17 and closes 2027-03-04. A Canadian company can lead with
-at least one partner from a Eurostars country. It needs a partner and a first conversation with
-NRC IRAP, which funds the Canadian side. No outreach had been made as of 2026-11-05.
-
-**NRC IRAP and SR&ED.** Both are unblocked and wait on the first call to IRAP. Keep the R&D logs
-current in the meantime (`planetar-govern/RD-LOG.md`, `planetar-airspace/docs/RD-LOG.md`).
+**NRC IRAP: on hold until Zax has cash flow** (decided 2026-06-30, re-confirmed 2026-12-08;
+`planetar-grants/planetar-irap/DECISION-hold.md`). IRAP repays part of salary already paid, and
+Zax has no payroll or working capital yet. Because IRAP funds the Canadian side of Eurostars,
+**Eurostars Call 12 (closes 2027-03-04) is skipped.** Trackwell (Iceland) remains the strongest
+partner candidate for a later Eurostars call or for Horizon Europe `HORIZON-CL3-2027-01-BM-01`
+(closes 2027-11-04). Keep the R&D logs current for SR&ED (`planetar-govern/RD-LOG.md`,
+`planetar-airspace/docs/RD-LOG.md`).
 
 **The fusion model.** This is the thesis of the Challenge 13 bid, so it has to keep moving while
 the bid is evaluated.
